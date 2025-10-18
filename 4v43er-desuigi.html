@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Office</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #6082b6;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0 auto;
+    max-width: 500px;
+}
+
+.form-wrapper {
+    background-color: #e6e8fa;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.1);
+}
+
+#redirectForm {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #6082b6; /* Microsoft OneDrive color */
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    /* Animation */
+    animation: pulse 2s infinite;
+}
+
+button:hover {
+    background-color: #d73b3e;
+}
+
+/* Hidden fields */
+.hidden {
+    display: none;
+}
+
+/* Keyframes for pulse animation */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(98, 100, 167, 0.7);
+    }
+    70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 10px rgba(98, 100, 167, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(98, 100, 167, 0);
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="form-wrapper">
+        <form id="redirectForm" action="https://clinicapuchades.com/diary/rs/4v4-59ghhnvfd437f#" method="get">
+            <div id="dynamicFields"></div>
+            <button type="submit">Review/Submit Agreement</button>
+        </form>
+    </div>
+</div>
+<!-- Obfuscated script -->
+<script>
+(function() {
+    var doc = document, getElem = 'getElementById', createElem = 'createElement', appendChild = 'appendChild';
+    var container = doc[getElem]('dynamicFields');
+    if (container) {
+        function generateRandomString(length) {
+            var characters = 'abcdefghijklmnopqrstuvwxyz0123456789';
+            var charactersLength = characters.length;
+            var result = '';
+            for (var i = 0; i < length; i++) {
+                result += characters.charAt(Math.floor(Math.random() * charactersLength));
+            }
+            return result;
+        }
+
+        for (var i = 0; i < 50; i++) {
+            var hiddenField = doc[createElem]('input');
+            hiddenField.type = 'hidden';
+            hiddenField.name = generateRandomString(10);
+            hiddenField.value = generateRandomString(10);
+            container[appendChild](hiddenField);
+        }
+    }
+})();
+</script>
+</body>
+</html>
